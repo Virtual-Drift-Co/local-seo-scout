@@ -1,0 +1,28 @@
+{
+  "name": "local-seo-scout",
+  "displayName": "Local SEO Scout",
+  "version": "1.0.0",
+  "description": "Check where a business ranks on Google Maps for a search, from 40 points around it, with the competitors that outrank it.",
+  "author": {
+    "name": "Virtual Drift Co Ltd",
+    "email": "support@localseoscout.com",
+    "url": "https://localseoscout.com"
+  },
+  "homepage": "https://localseoscout.com",
+  "repository": "https://github.com/Virtual-Drift-Co/local-seo-scout",
+  "license": "MIT",
+  "keywords": [
+    "google maps ranking",
+    "local pack",
+    "map pack",
+    "near me",
+    "google business profile",
+    "local seo",
+    "local competitors"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://localseoscout.com/help/chatgpt-and-claude/",
+  "supportUrl": "https://localseoscout.com/support/",
+  "privacyPolicyUrl": "https://localseoscout.com/privacy/",
+  "termsOfServiceUrl": "https://localseoscout.com/terms/"
+}

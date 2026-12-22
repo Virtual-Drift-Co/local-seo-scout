@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "local-seo-scout": {
+      "type": "http",
+      "url": "https://app.localseoscout.com/mcp"
+    }
+  }
+}
