@@ -1,0 +1,11 @@
+{
+  "name": "local-seo-scout",
+  "version": "1.0.0",
+  "description": "Check where a business ranks on Google Maps for a search, from 40 points around it, with the competitors that outrank it.",
+  "contextFileName": "skills/google-maps-ranking/SKILL.md",
+  "mcpServers": {
+    "local-seo-scout": {
+      "httpUrl": "https://app.localseoscout.com/mcp"
+    }
+  }
+}

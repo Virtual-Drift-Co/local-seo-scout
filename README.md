@@ -40,6 +40,7 @@ It suits business owners, marketers and agencies asking why a business is not sh
 | `.mcp.json` | The Local SEO Scout connector at `https://app.localseoscout.com/mcp` (HTTP, no authentication) |
 | `skills/google-maps-ranking/SKILL.md` | How to run a check and explain the result |
 | `assets/logo.png` | Listing icon |
+| `gemini-extension.json` | The same connector as a Gemini CLI extension: `gemini extensions install https://github.com/Virtual-Drift-Co/local-seo-scout` |
 
 ## Links
 
