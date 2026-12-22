@@ -6,7 +6,7 @@ license: MIT
 
 # Google Maps ranking checks with Local SEO Scout
 
-Local SEO Scout checks the Google Maps results for one search from 40 points within 1.5 km of a business, and reports how often the business shows in the top 3 (the local pack, or map pack), its average position, its weakest direction and the five competitors that do best. The map of all 40 points renders in a widget next to the text result.
+Local SEO Scout checks the Google Maps results for one search from 40 points within 1.5 km of a business (10 km for one that travels to its customers), and reports how often the business shows in the top 3 (the local pack, or map pack), its average position, its weakest direction and the five competitors that do best. The map of all 40 points renders in a widget next to the text result.
 
 ## When it fits
 
@@ -36,13 +36,14 @@ The connector has three tools:
 
 What a good check needs:
 
-1. **The business.** Its name plus its town or postcode, and its country (GB, IE, US, CA, AU or NZ). If several listings match, the tool returns them without running a check, and the person picks the right branch.
+1. **The business.** Its name plus its town or postcode, and its country (GB, IE, US, CA, AU or NZ). If several listings match, or the only match is a looser one (a similar rather than exact name), the tool returns them without running a check, and the person confirms the right listing.
 2. **One search term.** The words a customer types into Google Maps to find this kind of business:
    - Start from what the business is, as customers say it: "plumber", "dentist", "Indian restaurant", "wedding photographer". The business's main Google category is usually the right starting point.
    - Leave the town out. The check already searches from points around the business, so "plumber" is better than "plumber Bristol".
    - For a business with several services, the most valuable service is the best first check. Each check covers one search, so two or three focused checks say more than one vague one.
    - If the person names a search ("emergency plumber"), that search is the one to check.
-3. **Patience for about 30 seconds.** A new check takes around half a minute. If it is still running when the tool returns, the result has `status: "running"` and a `scan_id`, and `get_google_maps_ranking` with that `scan_id` returns the finished result.
+3. **Whether it travels to customers.** A plumber, cleaner or mobile mechanic who goes out to customers is checked across 10 km with `service_area: true`; a shop, café or clinic that customers visit is checked across 1.5 km (the default). The conversation usually makes this clear; if not, it is worth asking.
+4. **Patience for about 30 seconds.** A new check takes around half a minute. If it is still running when the tool returns, the result has `status: "running"` and a `scan_id`, and `get_google_maps_ranking` with that `scan_id` returns the finished result.
 
 A check of the same business and search from the past 7 days is reused, so asking again returns the same result rather than a new one.
 

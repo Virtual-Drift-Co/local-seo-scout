@@ -2,7 +2,7 @@
 
 Where does your business rank on Google Maps, and who is beating you? Local SEO Scout answers that inside Claude.
 
-Name a business and the search a customer would type, such as "plumber" or "dentist near me". Local SEO Scout checks the Google Maps results for that search from 40 points within 1.5 km of the business and shows:
+Name a business and the search a customer would type, such as "plumber" or "dentist near me". Local SEO Scout checks the Google Maps results for that search from 40 points within 1.5 km of the business (10 km for one that travels to its customers) and shows:
 
 - **Top 3 share:** how often the business appears in the local pack (map pack) across those points
 - **Average position** across all 40 points
