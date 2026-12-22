@@ -44,7 +44,7 @@ It suits business owners, marketers and agencies asking why a business is not sh
 ## Links
 
 - Website: https://localseoscout.com
-- Documentation: https://localseoscout.com/help/chatgpt-and-claude/
+- Documentation: https://localseoscout.com/help/claude/
 - Support: https://localseoscout.com/support/
 - Privacy policy: https://localseoscout.com/privacy/
 - Terms: https://localseoscout.com/terms/
